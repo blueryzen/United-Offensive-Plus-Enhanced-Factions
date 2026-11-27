@@ -1,0 +1,58 @@
+<table name="United Offensive Plus Enhanced Factions">
+
+	<Hooks directory="hooks">
+		<hook file="gamesetup.lua" source_file="lib/setups/gamesetup"/>
+		<hook file="menumanager.lua" source_file="lib/managers/menumanager"/>	
+		<hook file="unitedoffensive.lua" source_file="lib/tweak_data/groupaitweakdata"/>	
+		<hook file="groupaistatebase.lua" source_file="lib/managers/group_ai_states/groupaistatebase"/>
+		<hook file="elementspawnenemygroup.lua" source_file="lib/managers/mission/elementspawnenemygroup"/>
+	</Hooks>
+		
+	<AddFiles directory="assets">
+	<unit path="units/pd2_dlc_drm/characters/ene_bulldozer_medic_classic/ene_bulldozer_medic_classic"/>
+		<unit path="units/pd2_dlc_drm/characters/ene_bulldozer_medic_classic/ene_bulldozer_medic_classic_husk"/>
+		<object path="units/pd2_dlc_drm/characters/ene_bulldozer_medic_classic/ene_bulldozer_medic_classic"/>
+		<model path="units/pd2_dlc_drm/characters/ene_bulldozer_medic_classic/ene_bulldozer_medic_classic"/>
+		<cooked_physics path="units/pd2_dlc_drm/characters/ene_bulldozer_medic_classic/ene_bulldozer_medic_classic"/>
+		<material_config path="units/pd2_dlc_drm/characters/ene_bulldozer_medic_classic/ene_bulldozer_medic_classic"/>
+		<material_config path="units/pd2_dlc_drm/characters/ene_bulldozer_medic_classic/ene_bulldozer_medic_classic_contour"/>
+		<texture path="units/pd2_dlc_drm/characters/ene_bulldozer_medic_classic/ene_bulldozer_medic_classic_df"/>				
+		<sequence_manager path="units/pd2_dlc_drm/characters/ene_bulldozer_medic_classic/ene_bulldozer_medic_classic"/>		
+		
+		<unit path="units/pd2_dlc_drm/characters/ene_acc_bulldozer_medic_classic_back/ene_acc_bulldozer_medic_classic_back"/>
+		<object path="units/pd2_dlc_drm/characters/ene_acc_bulldozer_medic_classic_back/ene_acc_bulldozer_medic_classic_back"/>
+		<model path="units/pd2_dlc_drm/characters/ene_acc_bulldozer_medic_classic_back/ene_acc_bulldozer_medic_classic_back"/>
+		<cooked_physics path="units/pd2_dlc_drm/characters/ene_acc_bulldozer_medic_classic_back/ene_acc_bulldozer_medic_classic_back"/>
+		<material_config path="units/pd2_dlc_drm/characters/ene_acc_bulldozer_medic_classic_back/ene_acc_bulldozer_medic_classic_back"/>
+	
+		<unit path="units/pd2_dlc_drm/characters/ene_acc_bulldozer_medic_classic_chest/ene_acc_bulldozer_medic_classic_chest"/>
+		<object path="units/pd2_dlc_drm/characters/ene_acc_bulldozer_medic_classic_chest/ene_acc_bulldozer_medic_classic_chest"/>
+		<model path="units/pd2_dlc_drm/characters/ene_acc_bulldozer_medic_classic_chest/ene_acc_bulldozer_medic_classic_chest"/>
+		<cooked_physics path="units/pd2_dlc_drm/characters/ene_acc_bulldozer_medic_classic_chest/ene_acc_bulldozer_medic_classic_chest"/>
+		<material_config path="units/pd2_dlc_drm/characters/ene_acc_bulldozer_medic_classic_chest/ene_acc_bulldozer_medic_classic_chest"/>
+		
+		<unit path="units/pd2_dlc_drm/characters/ene_acc_bulldozer_medic_classic_helmet_plate/ene_acc_bulldozer_medic_classic_helmet_plate"/>
+		<object path="units/pd2_dlc_drm/characters/ene_acc_bulldozer_medic_classic_helmet_plate/ene_acc_bulldozer_medic_classic_helmet_plate"/>
+		<model path="units/pd2_dlc_drm/characters/ene_acc_bulldozer_medic_classic_helmet_plate/ene_acc_bulldozer_medic_classic_helmet_plate"/>
+		<cooked_physics path="units/pd2_dlc_drm/characters/ene_acc_bulldozer_medic_classic_helmet_plate/ene_acc_bulldozer_medic_classic_helmet_plate"/>
+		<material_config path="units/pd2_dlc_drm/characters/ene_acc_bulldozer_medic_classic_helmet_plate/ene_acc_bulldozer_medic_classic_helmet_plate"/>
+		
+		<unit path="units/pd2_dlc_drm/characters/ene_acc_bulldozer_medic_classic_neck/ene_acc_bulldozer_medic_classic_neck"/>
+		<object path="units/pd2_dlc_drm/characters/ene_acc_bulldozer_medic_classic_neck/ene_acc_bulldozer_medic_classic_neck"/>
+		<model path="units/pd2_dlc_drm/characters/ene_acc_bulldozer_medic_classic_neck/ene_acc_bulldozer_medic_classic_neck"/>
+		<cooked_physics path="units/pd2_dlc_drm/characters/ene_acc_bulldozer_medic_classic_neck/ene_acc_bulldozer_medic_classic_neck"/>
+		<material_config path="units/pd2_dlc_drm/characters/ene_acc_bulldozer_medic_classic_neck/ene_acc_bulldozer_medic_classic_neck"/>
+		
+		<unit path="units/pd2_dlc_drm/characters/ene_acc_bulldozer_medic_classic_stomache/ene_acc_bulldozer_medic_classic_stomache"/>
+		<object path="units/pd2_dlc_drm/characters/ene_acc_bulldozer_medic_classic_stomache/ene_acc_bulldozer_medic_classic_stomache"/>
+		<model path="units/pd2_dlc_drm/characters/ene_acc_bulldozer_medic_classic_stomache/ene_acc_bulldozer_medic_classic_stomache"/>
+		<cooked_physics path="units/pd2_dlc_drm/characters/ene_acc_bulldozer_medic_classic_stomache/ene_acc_bulldozer_medic_classic_stomache"/>
+		<material_config path="units/pd2_dlc_drm/characters/ene_acc_bulldozer_medic_classic_stomache/ene_acc_bulldozer_medic_classic_stomache"/>
+		
+		<unit path="units/pd2_dlc_drm/characters/ene_acc_bulldozer_medic_classic_throat/ene_acc_bulldozer_medic_classic_throat"/>
+		<object path="units/pd2_dlc_drm/characters/ene_acc_bulldozer_medic_classic_throat/ene_acc_bulldozer_medic_classic_throat"/>
+		<model path="units/pd2_dlc_drm/characters/ene_acc_bulldozer_medic_classic_throat/ene_acc_bulldozer_medic_classic_throat"/>
+		<cooked_physics path="units/pd2_dlc_drm/characters/ene_acc_bulldozer_medic_classic_throat/ene_acc_bulldozer_medic_classic_throat"/>
+		<material_config path="units/pd2_dlc_drm/characters/ene_acc_bulldozer_medic_classic_throat/ene_acc_bulldozer_medic_classic_throat"/>
+	</AddFiles>
+</table>

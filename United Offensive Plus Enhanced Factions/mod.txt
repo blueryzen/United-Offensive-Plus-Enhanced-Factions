@@ -1,0 +1,9 @@
+{
+    "name": "United Offensive Plus Enhanced Factions",
+    "description": "Allow enermies from lower difficulty to spawn in the difficulty you are playing, along with options to adjust.",
+    "author": "TK7, Schrodinger_Sig (Edited by GTTOP) (Enhanced By BlueRyzen)",
+    "contact": "BlueRyzen",
+    "version": "2.3",
+    "image": "OU.png",
+    "blt_version": 2
+}

@@ -1,0 +1,281 @@
+{
+	"menu_id": "UO_menu",
+	"parent_menu_id": "blt_options",
+	"title": "UO_menu_title",
+	"description": "UO_menu_desc",
+	"back_callback": "UOSave",
+	"items": [
+		{
+			"type": "multiple_choice",
+			"id": "UO_Lang",
+			"title": "UO_Lang_title",
+			"description": "UO_Lang_desc",
+			"callback": "UOCheckNum",
+			"items": [
+				"UO_Lang_en"
+			],
+			"value": "UO_Lang",
+			"default_value": 1
+		},
+		{
+			"type": "toggle",
+			"id": "UO_mix",
+			"title": "UO_mix_title",
+			"description": "UO_mix_desc",
+			"callback": "UOCheckOn",
+			"value": "UO_mix",
+			"default_value": true
+		},
+		{
+			"type": "divider",
+			"size": 32
+		},
+		{
+			"type": "multiple_choice",
+			"id": "UO_PO",
+			"title": "UO_PO_title",
+			"description": "UO_PO_desc",
+			"callback": "UOCheckNum",
+			"items": [
+				"UO_never_spawn",
+				"menu_difficulty_normal",
+				"menu_difficulty_hard",
+				"menu_difficulty_very_hard",
+				"menu_difficulty_overkill",
+				"menu_difficulty_easy_wish",
+				"menu_difficulty_apocalypse",
+				"menu_difficulty_sm_wish"
+			],
+			"value": "UO_PO",
+			"default_value": 1
+		},
+		{
+			"type": "multiple_choice",
+			"id": "UO_HRT",
+			"title": "UO_HRT_title",
+			"description": "UO_HRT_desc",
+			"callback": "UOCheckNum",
+			"items": [
+				"UO_never_spawn",
+				"menu_difficulty_normal",
+				"menu_difficulty_hard",
+				"menu_difficulty_very_hard",
+				"menu_difficulty_overkill",
+				"menu_difficulty_easy_wish",
+				"menu_difficulty_apocalypse",
+				"menu_difficulty_sm_wish"
+			],
+			"value": "UO_HRT",
+			"default_value": 1
+		},
+		{
+			"type": "multiple_choice",
+			"id": "UO_SNI",
+			"title": "UO_SNI_title",
+			"description": "UO_SNI_desc",
+			"callback": "UOCheckNum",
+			"items": [
+				"UO_never_spawn",
+				"menu_difficulty_normal",
+				"menu_difficulty_hard",
+				"menu_difficulty_very_hard",
+				"menu_difficulty_overkill",
+				"menu_difficulty_easy_wish",
+				"menu_difficulty_apocalypse",
+				"menu_difficulty_sm_wish"
+			],
+			"value": "UO_SNI",
+			"default_value": 1
+		},
+		{
+			"type": "multiple_choice",
+			"id": "UO_ZSNI",
+			"title": "UO_ZSNI_title",
+			"description": "UO_ZSNI_desc",
+			"callback": "UOCheckNum",
+			"items": [
+				"UO_never_spawn",
+				"menu_difficulty_normal",
+				"menu_difficulty_hard",
+				"menu_difficulty_very_hard",
+				"menu_difficulty_overkill",
+				"menu_difficulty_easy_wish",
+				"menu_difficulty_apocalypse",
+				"menu_difficulty_sm_wish"
+			],
+			"value": "UO_ZSNI",
+			"default_value": 1
+		},
+		{
+			"type": "multiple_choice",
+			"id": "UO_WSHI",
+			"title": "UO_WSHI_title",
+			"description": "UO_WSHI_desc",
+			"callback": "UOCheckNum",
+			"items": [
+				"UO_never_spawn",
+				"menu_difficulty_normal",
+				"menu_difficulty_hard",
+				"menu_difficulty_very_hard",
+				"menu_difficulty_overkill",
+				"menu_difficulty_easy_wish",
+				"menu_difficulty_apocalypse",
+				"menu_difficulty_sm_wish"
+			],
+			"value": "UO_WSHI",
+			"default_value": 1
+		},
+		{
+			"type": "multiple_choice",
+			"id": "UO_SWAT",
+			"title": "UO_SWAT_title",
+			"description": "UO_SWAT_desc",
+			"callback": "UOCheckNum",
+			"items": [
+				"UO_default_spawn",
+				"menu_difficulty_normal",
+				"menu_difficulty_hard",
+				"menu_difficulty_very_hard",
+				"menu_difficulty_overkill",
+				"menu_difficulty_easy_wish",
+				"menu_difficulty_apocalypse",
+				"menu_difficulty_sm_wish"
+			],
+			"value": "UO_SWAT",
+			"default_value": 1
+		},
+		{
+			"type": "multiple_choice",
+			"id": "UO_FBI",
+			"title": "UO_FBI_title",
+			"description": "UO_FBI_desc",
+			"callback": "UOCheckNum",
+			"items": [
+				"UO_default_spawn",
+				"menu_difficulty_normal",
+				"menu_difficulty_hard",
+				"menu_difficulty_very_hard",
+				"menu_difficulty_overkill",
+				"menu_difficulty_easy_wish",
+				"menu_difficulty_apocalypse",
+				"menu_difficulty_sm_wish"
+			],
+			"value": "UO_FBI",
+			"default_value": 1
+		},
+		{
+			"type": "multiple_choice",
+			"id": "UO_GESE",
+			"title": "UO_GESE_title",
+			"description": "UO_GESE_desc",
+			"callback": "UOCheckNum",
+			"items": [
+				"UO_default_spawn",
+				"menu_difficulty_normal",
+				"menu_difficulty_hard",
+				"menu_difficulty_very_hard",
+				"menu_difficulty_overkill",
+				"menu_difficulty_easy_wish",
+				"menu_difficulty_apocalypse",
+				"menu_difficulty_sm_wish"
+			],
+			"value": "UO_GESE",
+			"default_value": 1
+		},
+		{
+			"type": "multiple_choice",
+			"id": "UO_ZEAL",
+			"title": "UO_ZEAL_title",
+			"description": "UO_ZEAL_desc",
+			"callback": "UOCheckNum",
+			"items": [
+				"UO_default_spawn",
+				"menu_difficulty_normal",
+				"menu_difficulty_hard",
+				"menu_difficulty_very_hard",
+				"menu_difficulty_overkill",
+				"menu_difficulty_easy_wish",
+				"menu_difficulty_apocalypse",
+				"menu_difficulty_sm_wish"
+			],
+			"value": "UO_ZEAL",
+			"default_value": 1
+		},
+		{
+			"type": "multiple_choice",
+			"id": "UO_MS",
+			"title": "UO_MS_title",
+			"description": "UO_MS_desc",
+			"callback": "UOCheckNum",
+			"items": [
+				"UO_default_spawn",
+				"menu_difficulty_normal",
+				"menu_difficulty_hard",
+				"menu_difficulty_very_hard",
+				"menu_difficulty_overkill",
+				"menu_difficulty_easy_wish",
+				"menu_difficulty_apocalypse",
+				"menu_difficulty_sm_wish"
+			],
+			"value": "UO_MS",
+			"default_value": 1
+		},
+		{
+			"type": "multiple_choice",
+			"id": "UO_DZR",
+			"title": "UO_DZR_title",
+			"description": "UO_DZR_desc",
+			"callback": "UOCheckNum",
+			"items": [
+				"UO_default_spawn",
+				"menu_difficulty_normal",
+				"menu_difficulty_hard",
+				"menu_difficulty_very_hard",
+				"menu_difficulty_overkill",
+				"menu_difficulty_easy_wish",
+				"menu_difficulty_apocalypse",
+				"menu_difficulty_sm_wish"
+			],
+			"value": "UO_DZR",
+			"default_value": 1
+		},
+		{
+			"type": "multiple_choice",
+			"id": "UO_MDZR",
+			"title": "UO_MDZR_title",
+			"description": "UO_MDZR_desc",
+			"callback": "UOCheckNum",
+			"items": [
+				"UO_never_spawn",
+				"menu_difficulty_normal",
+				"menu_difficulty_hard",
+				"menu_difficulty_very_hard",
+				"menu_difficulty_overkill",
+				"menu_difficulty_easy_wish",
+				"menu_difficulty_apocalypse",
+				"menu_difficulty_sm_wish"
+			],
+			"value": "UO_MDZR",
+			"default_value": 1
+		},
+		{
+			"type": "multiple_choice",
+			"id": "UO_HDOZER",
+			"title": "UO_HDOZER_title",
+			"description": "UO_HDOZER_desc",
+			"callback": "UOCheckNum",
+			"items": [
+				"UO_never_spawn",
+				"menu_difficulty_normal",
+				"menu_difficulty_hard",
+				"menu_difficulty_very_hard",
+				"menu_difficulty_overkill",
+				"menu_difficulty_easy_wish",
+				"menu_difficulty_apocalypse",
+				"menu_difficulty_sm_wish"
+			],
+			"value": "UO_HDOZER",
+			"default_value": 1
+		}
+	]
+}

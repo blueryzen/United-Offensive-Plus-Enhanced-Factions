@@ -1,0 +1,17 @@
+{
+	"UO_menu_title": "UO联合进攻",
+	"UO_menu_desc": "或许某些兵种不该生成",
+	"UO_Lang_title": "语言",
+	"UO_Lang_desc": "很遗憾我中文也不怎么样XD",
+	"UO_Lang_en": "English",
+	"UO_Lang_zh_cn": "简体中文",
+	"UO_never_spawn": "不生成",
+	"UO_PO_title": "片警生成难度",
+	"UO_PO_desc": "40血，没有黑水版片警",
+	"UO_HRT_title": "HRT生成难度",
+	"UO_HRT_desc": "只有美国和脏比版HRT(人质救援小队)",
+	"UO_SCS_title": "特殊Gensec水军生成",
+	"UO_SCS_desc": "UMP45和XM1014的两个轻甲水军",
+	"UO_mix_title": "合并步枪兵与喷兵",
+	"UO_mix_desc": "让这两者生成频率相同"
+}
